@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspiracija za Danas</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); 
+            background-attachment: fixed;
+            color: #ffffff;
+            margin: 0; 
+            display: flex; 
+            min-height: 100vh;
+        }
+
+        .container { 
+            display: flex; 
+            width: 95%; 
+            max-width: 1400px; 
+            margin: 40px auto; 
+            gap: 30px; 
+        }
+
+        /* Glavni deo */
+        .main-content { 
+            flex: 2.5; 
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 60px; 
+            border-radius: 25px; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .citat-tekst { font-size: 2.5rem; font-style: italic; margin-bottom: 25px; line-height: 1.3; }
+        .citat-autor { font-size: 1.4rem; color: #b0b0b0; margin-bottom: 40px; }
+
+        button { 
+            padding: 18px 40px; 
+            background: linear-gradient(45deg, #ff416c, #ff4b2b); 
+            color: white; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: 0.4s;
+            box-shadow: 0 5px 20px rgba(255, 75, 43, 0.4);
+        }
+        button:hover { transform: scale(1.05); box-shadow: 0 8px 25px rgba(255, 75, 43, 0.6); }
+
+        /* Bočna traka - Proširena */
+        .sidebar { 
+            flex: 1; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 25px; 
+        }
+        
+        .ad-box { 
+            background: rgba(0,0,0,0.4); 
+            padding: 40px 20px; 
+            border-radius: 20px; 
+            border: 2px dashed #444; 
+            text-align: center;
+            color: #777;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .ad-box:hover { border-color: #ff4b2b; color: #aaa; }
+
+        .contact-box { 
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 30px; 
+            border-radius: 20px; 
+            text-align: center; 
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .contact-box h3 { margin-top: 0; color: #fff; }
+        .contact-box a { 
+            display: block;
+            margin-top: 10px;
+            color: #ff4b2b; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            text-decoration: none; 
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="main-content">
+        <h2 class="citat-tekst">"{{ citat.tekst }}"</h2>
+        <p class="citat-autor">— {{ citat.autor }}</p>
+        <button onclick="window.location.reload();">Novi citat</button>
+    </div>
+
+    <div class="sidebar">
+        <div class="ad-box">MESTO ZA VAŠU REKLAMU</div>
+        <div class="ad-box">MESTO ZA VAŠU REKLAMU</div>
+        <div class="contact-box">
+            <h3>Reklamirajte se kod nas</h3>
+            <p>Kontaktirajte nas na:</p>
+            <a href="mailto:nebeskikod1@gmail.com">nebeskikod1@gmail.com</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
